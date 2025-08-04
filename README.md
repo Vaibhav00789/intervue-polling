@@ -1,0 +1,4 @@
+This is a full-stack real-time polling web application built as part of an SDE Internship assignment by Intervue.io. The project features two roles: Teacher and Student. Teachers can create and launch live polls, while students can join using a unique Poll ID and vote in real-time. The results are displayed instantly with live updates.
+<img width="1920" height="1080" alt="IP2" src="https://github.com/user-attachments/assets/76ad2fb8-38ef-48c1-a6f2-51956a896f3d" />
+<img width="1920" height="1080" alt="IP1" src="https://github.com/user-attachments/assets/0edd54c3-2371-45bc-8fa2-d183d24a15e4" />
+The application is built using React.js on the frontend and Node.js (Express) with Socket.io on the backend. It demonstrates event-driven communication, state synchronization between users, and a clean, responsive UI. This system simulates a virtual classroom polling environment to make learning interactive and dynamic.
